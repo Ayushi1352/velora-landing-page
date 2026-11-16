@@ -18,8 +18,8 @@
       "logo": "/images/logo.webp",
       "logoLight": "/images/logo-light.webp",
       "logoAlt": "Velora — Fine Dining Restaurant",
-      "logoWidth": 1200,
-      "logoHeight": 357,
+      "logoWidth": 600,
+      "logoHeight": 178,
       "contactItems": [
         {
           "id": "call-us",

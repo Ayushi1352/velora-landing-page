@@ -10,8 +10,6 @@
   /* Velora theme */
   /* Brand (from the Velora logo: deep maroon with a gold swash) */
   --color-primary: #520008;
-  --color-primary-light: #7a1420;
-  --color-primary-dark: #420006;
   --color-gold: #a8742f;
   --color-gold-bright: #c89040;
   --color-gold-light: #f8d890;
@@ -37,15 +35,10 @@
 
   /* Overlays */
   --color-primary-8: rgba(82, 0, 8, 0.08);
-  --color-primary-30: rgba(82, 0, 8, 0.3);
-  --color-primary-70: rgba(82, 0, 8, 0.7);
   --color-gold-10: rgba(168, 116, 47, 0.1);
-  --color-gold-15: rgba(200, 144, 64, 0.15);
   --color-gold-30: rgba(200, 144, 64, 0.3);
   --color-gold-50: rgba(200, 144, 64, 0.5);
-  --color-heading-5: rgba(29, 21, 21, 0.05);
   --color-heading-20: rgba(29, 21, 21, 0.2);
-  --color-heading-60: rgba(29, 21, 21, 0.6);
   --color-heading-80: rgba(29, 21, 21, 0.8);
   --color-heading-85: rgba(29, 21, 21, 0.85);
   --color-bg-dark-20: rgba(29, 21, 21, 0.2);
@@ -64,15 +57,12 @@
   --color-white-60: rgba(255, 255, 255, 0.6);
   --color-white-70: rgba(255, 255, 255, 0.7);
   --color-white-80: rgba(255, 255, 255, 0.8);
-  --color-white-85: rgba(255, 255, 255, 0.85);
-  --color-white-95: rgba(255, 255, 255, 0.95);
 
   /* Shadows */
   --color-shadow-header: rgba(29, 21, 21, 0.4);
   --color-shadow-menu: rgba(29, 21, 21, 0.45);
   --color-shadow-button: rgba(82, 0, 8, 0.6);
   --color-shadow-hero-button: rgba(200, 144, 64, 0.55);
-  --color-shadow-hero-badge: rgba(0, 0, 0, 0.55);
   --color-shadow-about-photo: rgba(29, 21, 21, 0.4);
   --color-shadow-about-badge: rgba(29, 21, 21, 0.45);
   --color-shadow-card: rgba(29, 21, 21, 0.35);
