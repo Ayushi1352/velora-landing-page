@@ -20,7 +20,7 @@ export const FormSuccess = ({ name, title, message, leaving, visibleFor, onClose
       role="status"
       aria-live="polite"
       className={`relative overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg-alt)] py-4 pl-4 pr-11 transition-[opacity,transform] ease-[ease] starting:translate-y-2 starting:opacity-0 ${
-        // fades in when shown; fades out (duration = fadeFor in useDummySubmit) before it is removed
+        // fades in when shown; fades out (duration = FADE_FOR in useDummySubmit) before it is removed
         leaving ? "-translate-y-1.5 opacity-0 duration-[400ms]" : "duration-[450ms]"
       } ${className}`}
     >

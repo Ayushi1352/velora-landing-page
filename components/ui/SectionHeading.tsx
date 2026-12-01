@@ -5,16 +5,15 @@ type Props = {
   description?: string;
   align?: "left" | "center";
   tone?: "dark" | "light";
-  className?: string;
 };
 
 /** Section intro used across the page: gold label between hairlines, serif title with an italic highlight, optional text */
-export const SectionHeading = ({ label, titleTop, titleAccent, description, align = "left", tone = "dark", className = "" }: Props) => {
+export const SectionHeading = ({ label, titleTop, titleAccent, description, align = "left", tone = "dark" }: Props) => {
   const center = align === "center";
   const light = tone === "light";
 
   return (
-    <div data-reveal className={`${center ? "mx-auto max-w-2xl text-center" : "max-w-xl"} ${className}`}>
+    <div data-reveal className={center ? "mx-auto max-w-2xl text-center" : "max-w-xl"}>
       <p
         className={`inline-flex items-center gap-3 font-sans text-xs font-medium uppercase tracking-[0.3em] ${
           light ? "text-[var(--color-gold-light)]" : "text-[var(--color-gold)]"

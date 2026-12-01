@@ -2,22 +2,20 @@
 
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 
-export type SubmitStatus = "idle" | "sending" | "success" | "leaving";
+type SubmitStatus = "idle" | "sending" | "success" | "leaving";
 
-type Options = {
-  /** simulated network delay before the form counts as sent */
-  sendDelay?: number;
-  /** how long the thank-you message stays visible before it hides itself */
-  visibleFor?: number;
-  /** length of the fade-out animation (keep in sync with the fade-out in FormSuccess) */
-  fadeFor?: number;
-};
+/** simulated network delay before the form counts as sent */
+const SEND_DELAY = 1200;
+/** how long the thank-you message stays visible before it hides itself */
+const VISIBLE_FOR = 5000;
+/** length of the fade-out animation (keep in sync with the fade-out in FormSuccess) */
+const FADE_FOR = 400;
 
 /**
  * Dummy form submission: shows a sending state, resets the form, then shows a
- * thank-you message that always hides itself after `visibleFor` ms.
+ * thank-you message that always hides itself after VISIBLE_FOR ms.
  */
-export function useDummySubmit({ sendDelay = 1200, visibleFor = 5000, fadeFor = 400 }: Options = {}) {
+export function useDummySubmit() {
   const [status, setStatus] = useState<SubmitStatus>("idle");
   const [name, setName] = useState("");
   // incremented on every successful send so callers can remount (fully reset) the form
@@ -36,8 +34,8 @@ export function useDummySubmit({ sendDelay = 1200, visibleFor = 5000, fadeFor = 
   const hide = useCallback(() => {
     clearTimers();
     setStatus("leaving");
-    later(() => setStatus("idle"), fadeFor);
-  }, [clearTimers, later, fadeFor]);
+    later(() => setStatus("idle"), FADE_FOR);
+  }, [clearTimers, later]);
 
   // stop pending timers if the visitor leaves the page
   useEffect(() => clearTimers, [clearTimers]);
@@ -53,8 +51,8 @@ export function useDummySubmit({ sendDelay = 1200, visibleFor = 5000, fadeFor = 
       setName(firstName);
       setRound((count) => count + 1);
       setStatus("success");
-      later(hide, visibleFor);
-    }, sendDelay);
+      later(hide, VISIBLE_FOR);
+    }, SEND_DELAY);
   };
 
   /** hide the message as soon as the visitor starts filling the form again */
@@ -73,7 +71,7 @@ export function useDummySubmit({ sendDelay = 1200, visibleFor = 5000, fadeFor = 
     round,
     sending: status === "sending",
     showMessage: status === "success" || status === "leaving",
-    visibleFor,
+    visibleFor: VISIBLE_FOR,
     onSubmit,
     onInput,
     dismiss,
