@@ -1,13 +1,14 @@
 import Image from "next/image";
-import type { HeroData } from "@/types/templates.types";
+import type { HeroData, MenuCategory } from "@/types/templates.types";
 import { Icon } from "@/components/ui/Icon";
 
 /** Plays once on load (CSS @starting-style), so the hero never waits for JavaScript */
 const enter = "transition-[opacity,transform] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] starting:translate-y-7 starting:opacity-0";
 
-// the ticker under the hero lists every dish on the menu (`dishes`)
-export const HeroSection = ({ data }: { data?: HeroData }) => {
+// the ticker under the hero lists every dish on the menu (`categories`)
+export const HeroSection = ({ data, categories = [] }: { data?: HeroData; categories?: MenuCategory[] }) => {
   if (!data) return null;
+  const dishes = categories.flatMap((category) => category.items);
 
   return (
     <div id={data.id}>
@@ -90,14 +91,14 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
       </section>
 
       {/* dish ticker; the list is doubled so the loop has no gap, and the copy is hidden from screen readers */}
-      {data.dishes.length > 0 && (
+      {dishes.length > 0 && (
         <div className="relative -mt-px overflow-hidden bg-[var(--color-primary)] py-4 text-[var(--color-white)]">
           <div className="flex w-max animate-marquee motion-reduce:animate-none">
             {[0, 1].map((copy) => (
               <ul key={copy} aria-hidden={copy === 1} className="flex shrink-0 items-center">
-                {data.dishes.map((dish) => (
-                  <li key={dish} className="flex items-center gap-7 whitespace-nowrap pl-7 font-heading text-2xl italic">
-                    {dish}
+                {dishes.map((dish) => (
+                  <li key={dish.id} className="flex items-center gap-7 whitespace-nowrap pl-7 font-heading text-2xl italic">
+                    {dish.name}
                     <span aria-hidden="true" className="size-2 rotate-45 bg-[var(--color-gold-bright)]" />
                   </li>
                 ))}

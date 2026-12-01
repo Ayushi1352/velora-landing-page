@@ -87,7 +87,6 @@ export interface HeroData {
   image: string;
   imageAlt: string;
   features: IconCard[];
-  dishes: string[];
 }
 
 export interface AboutData {
