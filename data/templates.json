@@ -25,28 +25,38 @@
           "id": "call-us",
           "icon": "FaPhoneAlt",
           "title": "Call Us",
-          "lines": ["+1 0000000000"],
+          "lines": [
+            "+1 0000000000"
+          ],
           "url": "tel:+10000000000"
         },
         {
           "id": "email-us",
           "icon": "FaEnvelope",
           "title": "Email Us",
-          "lines": ["info@xyz.com"],
+          "lines": [
+            "info@xyz.com"
+          ],
           "url": "mailto:info@xyz.com"
         },
         {
           "id": "our-location",
           "icon": "FaMapMarkerAlt",
           "title": "Our Location",
-          "lines": ["350 Fifth Avenue,", "New York, NY 10118, USA"],
+          "lines": [
+            "350 Fifth Avenue,",
+            "New York, NY 10118, USA"
+          ],
           "url": "https://www.google.com/maps/search/?api=1&query=350+Fifth+Avenue+New+York+NY+10118+USA"
         },
         {
           "id": "working-hours",
           "icon": "LuClock",
           "title": "Working Hours",
-          "lines": ["Mon - Sun", "10:00 AM - 11:00 PM"],
+          "lines": [
+            "Mon - Sun",
+            "10:00 AM - 11:00 PM"
+          ],
           "url": ""
         }
       ]
@@ -77,7 +87,11 @@
         }
       ],
       "copyrightText": "© {year} Velora. All Rights Reserved. Powered by Lestow.",
-      "motto": ["Taste", "Elegance", "Moments"]
+      "motto": [
+        "Taste",
+        "Elegance",
+        "Moments"
+      ]
     }
   },
   "categories": {
@@ -89,13 +103,41 @@
               "logoUrl": "/",
               "homeLabel": "Velora — back to top",
               "navLinks": [
-                { "id": "home", "label": "Home", "url": "#home" },
-                { "id": "about-us", "label": "About Us", "url": "#about" },
-                { "id": "our-menu", "label": "Our Menu", "url": "#menu" },
-                { "id": "our-chefs", "label": "Our Chefs", "url": "#chefs" },
-                { "id": "gallery", "label": "Gallery", "url": "#gallery" },
-                { "id": "testimonials", "label": "Testimonials", "url": "#testimonials" },
-                { "id": "book-a-table", "label": "Book a Table", "url": "#reservation" }
+                {
+                  "id": "home",
+                  "label": "Home",
+                  "url": "#home"
+                },
+                {
+                  "id": "about-us",
+                  "label": "About Us",
+                  "url": "#about"
+                },
+                {
+                  "id": "our-menu",
+                  "label": "Our Menu",
+                  "url": "#menu"
+                },
+                {
+                  "id": "our-chefs",
+                  "label": "Our Chefs",
+                  "url": "#chefs"
+                },
+                {
+                  "id": "gallery",
+                  "label": "Gallery",
+                  "url": "#gallery"
+                },
+                {
+                  "id": "testimonials",
+                  "label": "Testimonials",
+                  "url": "#testimonials"
+                },
+                {
+                  "id": "book-a-table",
+                  "label": "Book a Table",
+                  "url": "#reservation"
+                }
               ],
               "buttonText": "Book a Table",
               "buttonUrl": "#reservation",
@@ -138,6 +180,20 @@
                   "title": "Memorable Moments",
                   "text": "Every visit, a celebration worth remembering."
                 }
+              ],
+              "dishes": [
+                "Truffle Arancini",
+                "Grilled Prawns",
+                "Bruschetta Trio",
+                "Roasted Mushroom Crostini",
+                "Herb Crusted Salmon",
+                "Grilled Lamb Chops",
+                "Wild Mushroom Risotto",
+                "Chicken Supreme",
+                "Classic Tiramisu",
+                "Chocolate Lava Cake",
+                "Crème Brûlée",
+                "Seasonal Fruit Tart"
               ]
             }
           }
@@ -236,10 +292,30 @@
                   "image": "/images/menu-starters-scallops.webp",
                   "imageAlt": "Seared scallops plated with a crisp garnish",
                   "items": [
-                    { "id": "truffle-arancini", "name": "Truffle Arancini", "price": "₹ 550", "description": "Crispy risotto balls with truffle aioli" },
-                    { "id": "grilled-prawns", "name": "Grilled Prawns", "price": "₹ 650", "description": "Succulent prawns with herb butter" },
-                    { "id": "bruschetta-trio", "name": "Bruschetta Trio", "price": "₹ 450", "description": "Tomato, burrata & pesto on sourdough" },
-                    { "id": "roasted-mushroom-crostini", "name": "Roasted Mushroom Crostini", "price": "₹ 500", "description": "Wild mushrooms, herbs, parmesan" }
+                    {
+                      "id": "truffle-arancini",
+                      "name": "Truffle Arancini",
+                      "price": "₹ 550",
+                      "description": "Crispy risotto balls with truffle aioli"
+                    },
+                    {
+                      "id": "grilled-prawns",
+                      "name": "Grilled Prawns",
+                      "price": "₹ 650",
+                      "description": "Succulent prawns with herb butter"
+                    },
+                    {
+                      "id": "bruschetta-trio",
+                      "name": "Bruschetta Trio",
+                      "price": "₹ 450",
+                      "description": "Tomato, burrata & pesto on sourdough"
+                    },
+                    {
+                      "id": "roasted-mushroom-crostini",
+                      "name": "Roasted Mushroom Crostini",
+                      "price": "₹ 500",
+                      "description": "Wild mushrooms, herbs, parmesan"
+                    }
                   ]
                 },
                 {
@@ -250,10 +326,30 @@
                   "image": "/images/menu-main-lamb-chops.webp",
                   "imageAlt": "Grilled lamb chops on mashed potatoes",
                   "items": [
-                    { "id": "herb-crusted-salmon", "name": "Herb Crusted Salmon", "price": "₹ 950", "description": "Served with seasonal vegetables" },
-                    { "id": "grilled-lamb-chops", "name": "Grilled Lamb Chops", "price": "₹ 1,150", "description": "With rosemary jus and mashed potatoes" },
-                    { "id": "wild-mushroom-risotto", "name": "Wild Mushroom Risotto", "price": "₹ 850", "description": "Creamy arborio rice with truffle oil" },
-                    { "id": "chicken-supreme", "name": "Chicken Supreme", "price": "₹ 900", "description": "With roasted vegetables and herb sauce" }
+                    {
+                      "id": "herb-crusted-salmon",
+                      "name": "Herb Crusted Salmon",
+                      "price": "₹ 950",
+                      "description": "Served with seasonal vegetables"
+                    },
+                    {
+                      "id": "grilled-lamb-chops",
+                      "name": "Grilled Lamb Chops",
+                      "price": "₹ 1,150",
+                      "description": "With rosemary jus and mashed potatoes"
+                    },
+                    {
+                      "id": "wild-mushroom-risotto",
+                      "name": "Wild Mushroom Risotto",
+                      "price": "₹ 850",
+                      "description": "Creamy arborio rice with truffle oil"
+                    },
+                    {
+                      "id": "chicken-supreme",
+                      "name": "Chicken Supreme",
+                      "price": "₹ 900",
+                      "description": "With roasted vegetables and herb sauce"
+                    }
                   ]
                 },
                 {
@@ -264,18 +360,58 @@
                   "image": "/images/menu-desserts-lava-cake.webp",
                   "imageAlt": "Chocolate lava cake with berries and ice cream",
                   "items": [
-                    { "id": "classic-tiramisu", "name": "Classic Tiramisu", "price": "₹ 450", "description": "Layers of coffee, mascarpone and cocoa" },
-                    { "id": "chocolate-lava-cake", "name": "Chocolate Lava Cake", "price": "₹ 500", "description": "With vanilla bean ice cream" },
-                    { "id": "creme-brulee", "name": "Crème Brûlée", "price": "₹ 450", "description": "Rich custard with caramelized sugar" },
-                    { "id": "seasonal-fruit-tart", "name": "Seasonal Fruit Tart", "price": "₹ 400", "description": "Fresh fruits with pastry cream" }
+                    {
+                      "id": "classic-tiramisu",
+                      "name": "Classic Tiramisu",
+                      "price": "₹ 450",
+                      "description": "Layers of coffee, mascarpone and cocoa"
+                    },
+                    {
+                      "id": "chocolate-lava-cake",
+                      "name": "Chocolate Lava Cake",
+                      "price": "₹ 500",
+                      "description": "With vanilla bean ice cream"
+                    },
+                    {
+                      "id": "creme-brulee",
+                      "name": "Crème Brûlée",
+                      "price": "₹ 450",
+                      "description": "Rich custard with caramelized sugar"
+                    },
+                    {
+                      "id": "seasonal-fruit-tart",
+                      "name": "Seasonal Fruit Tart",
+                      "price": "₹ 400",
+                      "description": "Fresh fruits with pastry cream"
+                    }
                   ]
                 }
               ],
               "courses": [
-                { "id": "appetizers", "title": "Appetizers", "image": "/images/category-appetizers.webp", "imageAlt": "Bruschetta with tomatoes, basil and parmesan" },
-                { "id": "main-course", "title": "Main Course", "image": "/images/category-main-course.webp", "imageAlt": "Filet steak with roasted vegetables" },
-                { "id": "seafood", "title": "Seafood", "image": "/images/category-seafood.webp", "imageAlt": "Fresh oysters on ice with lemon" },
-                { "id": "desserts", "title": "Desserts", "image": "/images/category-desserts.webp", "imageAlt": "Chocolate lava cake with berries and ice cream" }
+                {
+                  "id": "appetizers",
+                  "title": "Appetizers",
+                  "image": "/images/category-appetizers.webp",
+                  "imageAlt": "Bruschetta with tomatoes, basil and parmesan"
+                },
+                {
+                  "id": "main-course",
+                  "title": "Main Course",
+                  "image": "/images/category-main-course.webp",
+                  "imageAlt": "Filet steak with roasted vegetables"
+                },
+                {
+                  "id": "seafood",
+                  "title": "Seafood",
+                  "image": "/images/category-seafood.webp",
+                  "imageAlt": "Fresh oysters on ice with lemon"
+                },
+                {
+                  "id": "desserts",
+                  "title": "Desserts",
+                  "image": "/images/category-desserts.webp",
+                  "imageAlt": "Chocolate lava cake with berries and ice cream"
+                }
               ],
               "cta": {
                 "text": "Found something you love? Reserve your table and taste it tonight.",
@@ -312,8 +448,18 @@
                 }
               ],
               "socialLinks": [
-                { "id": "facebook", "icon": "FaFacebookF", "label": "Facebook", "url": "https://www.facebook.com/" },
-                { "id": "instagram", "icon": "FaInstagram", "label": "Instagram", "url": "https://www.instagram.com/" }
+                {
+                  "id": "facebook",
+                  "icon": "FaFacebookF",
+                  "label": "Facebook",
+                  "url": "https://www.facebook.com/"
+                },
+                {
+                  "id": "instagram",
+                  "icon": "FaInstagram",
+                  "label": "Instagram",
+                  "url": "https://www.instagram.com/"
+                }
               ],
               "socialLabel": "{name} on {network}"
             }
@@ -328,18 +474,66 @@
               "titleAccent": "Beyond the Table",
               "description": "A glimpse into our food, ambience, and the unforgettable experiences we create for our guests.",
               "items": [
-                {"id": "elegant-dining-table", "title": "Elegant round dining table with flowers", "image": "/images/gallery-dining-room.webp"},
-                {"id": "seared-scallops", "title": "Seared scallops with crisp tuile", "image": "/images/gallery-scallops.webp"},
-                {"id": "strawberry-cocktail", "title": "Strawberry cocktail by lamplight", "image": "/images/gallery-cocktail.webp"},
-                {"id": "chef-garnishing-fish", "title": "Chef garnishing seared fish", "image": "/images/gallery-seared-fish.webp"},
-                {"id": "grilled-lamb-chops", "title": "Grilled lamb chops on mashed potatoes", "image": "/images/gallery-lamb-chops.webp"},
-                {"id": "velvet-chairs", "title": "Velvet chairs around a candlelit table", "image": "/images/gallery-velvet-table.webp"},
-                {"id": "chocolate-lava-cake", "title": "Chocolate lava cake with ice cream", "image": "/images/gallery-lava-cake.webp"},
-                {"id": "warmly-lit-interior", "title": "Warmly lit restaurant interior", "image": "/images/gallery-restaurant-interior.webp"},
-                {"id": "event-canapes", "title": "Canapés displayed for an event", "image": "/images/gallery-event-canapes.webp"},
-                {"id": "scallops-on-cauliflower", "title": "Seared scallops on cauliflower purée", "image": "/images/gallery-plated-scallops.webp"},
-                {"id": "seared-steak-by-candlelight", "title": "Seared steak by candlelight", "image": "/images/gallery-steak.webp"},
-                {"id": "plated-lamb", "title": "Plated lamb with seasonal garnish", "image": "/images/gallery-plated-lamb.webp"}
+                {
+                  "id": "elegant-dining-table",
+                  "title": "Elegant round dining table with flowers",
+                  "image": "/images/gallery-dining-room.webp"
+                },
+                {
+                  "id": "seared-scallops",
+                  "title": "Seared scallops with crisp tuile",
+                  "image": "/images/gallery-scallops.webp"
+                },
+                {
+                  "id": "strawberry-cocktail",
+                  "title": "Strawberry cocktail by lamplight",
+                  "image": "/images/gallery-cocktail.webp"
+                },
+                {
+                  "id": "chef-garnishing-fish",
+                  "title": "Chef garnishing seared fish",
+                  "image": "/images/gallery-seared-fish.webp"
+                },
+                {
+                  "id": "grilled-lamb-chops",
+                  "title": "Grilled lamb chops on mashed potatoes",
+                  "image": "/images/gallery-lamb-chops.webp"
+                },
+                {
+                  "id": "velvet-chairs",
+                  "title": "Velvet chairs around a candlelit table",
+                  "image": "/images/gallery-velvet-table.webp"
+                },
+                {
+                  "id": "chocolate-lava-cake",
+                  "title": "Chocolate lava cake with ice cream",
+                  "image": "/images/gallery-lava-cake.webp"
+                },
+                {
+                  "id": "warmly-lit-interior",
+                  "title": "Warmly lit restaurant interior",
+                  "image": "/images/gallery-restaurant-interior.webp"
+                },
+                {
+                  "id": "event-canapes",
+                  "title": "Canapés displayed for an event",
+                  "image": "/images/gallery-event-canapes.webp"
+                },
+                {
+                  "id": "scallops-on-cauliflower",
+                  "title": "Seared scallops on cauliflower purée",
+                  "image": "/images/gallery-plated-scallops.webp"
+                },
+                {
+                  "id": "seared-steak-by-candlelight",
+                  "title": "Seared steak by candlelight",
+                  "image": "/images/gallery-steak.webp"
+                },
+                {
+                  "id": "plated-lamb",
+                  "title": "Plated lamb with seasonal garnish",
+                  "image": "/images/gallery-plated-lamb.webp"
+                }
               ],
               "viewerLabel": "Gallery image viewer",
               "openLabel": "Open image: {title}",
@@ -367,15 +561,69 @@
               "nextLabel": "Next testimonial",
               "showLabel": "Show testimonial from {name}",
               "items": [
-                { "id": "emily-carter", "name": "Emily Carter", "role": "Food Enthusiast", "image": "/images/guest-emily-carter.webp", "quote": "An exceptional dining experience! The food, ambiance, and service were simply outstanding. Every detail made our evening truly special." },
-                { "id": "sophia-bennett", "name": "Sophia Bennett", "role": "Lifestyle Influencer", "image": "/images/guest-sophia-bennett.webp", "quote": "Amazing flavors and a warm ambiance. This place never disappoints!" },
-                { "id": "james-wilson", "name": "James Wilson", "role": "Travel Blogger", "image": "/images/guest-james-wilson.webp", "quote": "Delicious food, beautiful atmosphere, and friendly staff. A perfect place for a memorable dining experience." },
-                { "id": "priya-sharma", "name": "Priya Sharma", "role": "New Delhi", "image": "/images/guest-priya-sharma.webp", "quote": "An exceptional dining experience! The food was delicious, beautifully presented, and the service was simply outstanding. Will definitely be back!" },
-                { "id": "rahul-mehta", "name": "Rahul Mehta", "role": "Gurugram", "image": "/images/guest-rahul-mehta.webp", "quote": "Amazing food, warm ambiance and attentive staff. Every dish we tried was full of flavor. It's our new favorite place in the city." },
-                { "id": "ananya-verma", "name": "Ananya Verma", "role": "Noida", "image": "/images/guest-ananya-verma.webp", "quote": "From the starters to the desserts, everything was perfect. The atmosphere is elegant yet comfortable. Highly recommended for special occasions!" },
-                { "id": "karan-malhotra", "name": "Karan Malhotra", "role": "Faridabad", "image": "/images/guest-karan-malhotra.webp", "quote": "A perfect blend of great food, beautiful ambience and excellent hospitality. The whole experience was memorable and absolutely worth it." },
-                { "id": "sneha-kapoor", "name": "Sneha Kapoor", "role": "Ghaziabad", "image": "/images/guest-sneha-kapoor.webp", "quote": "We celebrated our anniversary here and it was truly special. The food, service and ambience exceeded all our expectations." },
-                { "id": "amit-sinha", "name": "Amit Sinha", "role": "New Delhi", "image": "/images/guest-amit-sinha.webp", "quote": "One of the best dining experiences I've had in a long time. The attention to detail in both food and service is remarkable." }
+                {
+                  "id": "emily-carter",
+                  "name": "Emily Carter",
+                  "role": "Food Enthusiast",
+                  "image": "/images/guest-emily-carter.webp",
+                  "quote": "An exceptional dining experience! The food, ambiance, and service were simply outstanding. Every detail made our evening truly special."
+                },
+                {
+                  "id": "sophia-bennett",
+                  "name": "Sophia Bennett",
+                  "role": "Lifestyle Influencer",
+                  "image": "/images/guest-sophia-bennett.webp",
+                  "quote": "Amazing flavors and a warm ambiance. This place never disappoints!"
+                },
+                {
+                  "id": "james-wilson",
+                  "name": "James Wilson",
+                  "role": "Travel Blogger",
+                  "image": "/images/guest-james-wilson.webp",
+                  "quote": "Delicious food, beautiful atmosphere, and friendly staff. A perfect place for a memorable dining experience."
+                },
+                {
+                  "id": "priya-sharma",
+                  "name": "Priya Sharma",
+                  "role": "New Delhi",
+                  "image": "/images/guest-priya-sharma.webp",
+                  "quote": "An exceptional dining experience! The food was delicious, beautifully presented, and the service was simply outstanding. Will definitely be back!"
+                },
+                {
+                  "id": "rahul-mehta",
+                  "name": "Rahul Mehta",
+                  "role": "Gurugram",
+                  "image": "/images/guest-rahul-mehta.webp",
+                  "quote": "Amazing food, warm ambiance and attentive staff. Every dish we tried was full of flavor. It's our new favorite place in the city."
+                },
+                {
+                  "id": "ananya-verma",
+                  "name": "Ananya Verma",
+                  "role": "Noida",
+                  "image": "/images/guest-ananya-verma.webp",
+                  "quote": "From the starters to the desserts, everything was perfect. The atmosphere is elegant yet comfortable. Highly recommended for special occasions!"
+                },
+                {
+                  "id": "karan-malhotra",
+                  "name": "Karan Malhotra",
+                  "role": "Faridabad",
+                  "image": "/images/guest-karan-malhotra.webp",
+                  "quote": "A perfect blend of great food, beautiful ambience and excellent hospitality. The whole experience was memorable and absolutely worth it."
+                },
+                {
+                  "id": "sneha-kapoor",
+                  "name": "Sneha Kapoor",
+                  "role": "Ghaziabad",
+                  "image": "/images/guest-sneha-kapoor.webp",
+                  "quote": "We celebrated our anniversary here and it was truly special. The food, service and ambience exceeded all our expectations."
+                },
+                {
+                  "id": "amit-sinha",
+                  "name": "Amit Sinha",
+                  "role": "New Delhi",
+                  "image": "/images/guest-amit-sinha.webp",
+                  "quote": "One of the best dining experiences I've had in a long time. The attention to detail in both food and service is remarkable."
+                }
               ]
             }
           }
@@ -408,8 +656,25 @@
                 "time": "Select Time*",
                 "request": "Special Request (Optional)"
               },
-              "guestOptions": ["1 Guest", "2 Guests", "3 Guests", "4 Guests", "5 Guests", "6 Guests", "7+ Guests"],
-              "timeOptions": ["12:00 PM", "01:00 PM", "02:00 PM", "03:00 PM", "07:00 PM", "08:00 PM", "09:00 PM", "10:00 PM"],
+              "guestOptions": [
+                "1 Guest",
+                "2 Guests",
+                "3 Guests",
+                "4 Guests",
+                "5 Guests",
+                "6 Guests",
+                "7+ Guests"
+              ],
+              "timeOptions": [
+                "12:00 PM",
+                "01:00 PM",
+                "02:00 PM",
+                "03:00 PM",
+                "07:00 PM",
+                "08:00 PM",
+                "09:00 PM",
+                "10:00 PM"
+              ],
               "button": "Book a Table",
               "sending": "Booking…",
               "successTitle": "Thank you, {name}!",
@@ -428,13 +693,34 @@
           "pages": {
             "home": {
               "components": [
-                { "key": "Hero", "component": "RestaurantHero1" },
-                { "key": "About", "component": "RestaurantAbout1" },
-                { "key": "Menu", "component": "RestaurantMenu1" },
-                { "key": "Chefs", "component": "RestaurantChefs1" },
-                { "key": "Gallery", "component": "RestaurantGallery1" },
-                { "key": "Testimonials", "component": "RestaurantTestimonials1" },
-                { "key": "Contact", "component": "RestaurantContact1" }
+                {
+                  "key": "Hero",
+                  "component": "RestaurantHero1"
+                },
+                {
+                  "key": "About",
+                  "component": "RestaurantAbout1"
+                },
+                {
+                  "key": "Menu",
+                  "component": "RestaurantMenu1"
+                },
+                {
+                  "key": "Chefs",
+                  "component": "RestaurantChefs1"
+                },
+                {
+                  "key": "Gallery",
+                  "component": "RestaurantGallery1"
+                },
+                {
+                  "key": "Testimonials",
+                  "component": "RestaurantTestimonials1"
+                },
+                {
+                  "key": "Contact",
+                  "component": "RestaurantContact1"
+                }
               ]
             }
           }

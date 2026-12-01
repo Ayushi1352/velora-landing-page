@@ -2,7 +2,6 @@ import type { IconType } from "react-icons";
 import { FaEnvelope, FaFacebookF, FaInstagram, FaMapMarkerAlt, FaPhoneAlt, FaQuoteLeft, FaStar, FaYoutube } from "react-icons/fa";
 import {
   LuArrowRight,
-  LuCalendarCheck,
   LuCheck,
   LuChefHat,
   LuChevronDown,
@@ -32,7 +31,6 @@ const icons: Record<string, IconType> = {
   FaStar,
   FaYoutube,
   LuArrowRight,
-  LuCalendarCheck,
   LuCheck,
   LuChefHat,
   LuChevronDown,

@@ -11,7 +11,6 @@ import { ContactSection } from "@/components/sections/ContactSection";
 const templateData: RestaurantTemplateData = rawData;
 const sectionData = templateData.categories.Restaurant.sections;
 const commonData = templateData.common;
-const menuData = sectionData.Menu?.variants?.RestaurantMenu1;
 
 /*
   One landing page with a section for each page of the Velora website (no blog). Book a Table is merged
@@ -20,9 +19,9 @@ const menuData = sectionData.Menu?.variants?.RestaurantMenu1;
 export default function Home() {
   return (
     <main className="flex-1">
-      <HeroSection data={sectionData.Hero?.variants?.RestaurantHero1} dishes={menuData?.categories.flatMap((category) => category.items)} />
+      <HeroSection data={sectionData.Hero?.variants?.RestaurantHero1} />
       <AboutSection data={sectionData.About?.variants?.RestaurantAbout1} />
-      <MenuSection data={menuData} />
+      <MenuSection data={sectionData.Menu?.variants?.RestaurantMenu1} />
       <ChefsSection data={sectionData.Chefs?.variants?.RestaurantChefs1} />
       <GallerySection data={sectionData.Gallery?.variants?.RestaurantGallery1} />
       <TestimonialsSection data={sectionData.Testimonials?.variants?.RestaurantTestimonials1} />
